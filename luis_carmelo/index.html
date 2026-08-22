@@ -3,271 +3,240 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Luis Carmelo · Cortador de jamón para eventos</title>
-<meta name="description" content="Cortador profesional de jamón ibérico para bodas, eventos de empresa y celebraciones privadas. Servicio completo: producto, corte en directo y montaje.">
+<title>Luis Carmelo · Cortador de jamón profesional para bodas y eventos en Barcelona</title>
+<meta name="description" content="Cortador profesional de jamón ibérico para bodas, empresas y eventos en Barcelona. Corte en directo, showcooking y el único servicio de jamón + guitarra española en vivo. Marcas: 959 Consorcio Jabugo, Joselito, Azuaga.">
+<meta property="og:title" content="Luis Carmelo · Jamón & Guitarra">
+<meta property="og:image" content="material/retrato_959_apunta_camara_og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-/* ─────────────────────────────────────────────────────────────────────
-   DEMO · Luis Carmelo — cortador de jamón (cliente de CLIPEYA)
-   Estructura: esqueleto de intención "cortador de jamón para eventos"
-   (medido en cortadoresmadrid.com) + el CORTADOR como protagonista
-   (medido en turismodeljamon.com), que es lo que sostiene un high ticket.
-   ⚠️ TODO dato entre [corchetes] es un HUECO: lo rellena el cliente.
-      No hay ni una cifra, reseña ni claim inventado.
-   ───────────────────────────────────────────────────────────────────── */
-:root{
-  --tinta:#12100E; --tinta-2:#1C1916; --linea:#2E2823;
-  --crema:#F4EFE7; --crema-2:#C9BFB1; --gris:#8A8078;
-  --iberico:#8C2F2A;      /* rojo jamón, un solo acento */
-  --oro:#C9A227;          /* solo para detalles finos */
-  --r:14px;
-}
+/* DEMO CLIPEYA · Luis Carmelo — reconstruida 22-ago con material 100% REAL de su IG
+   (catálogo material/_CATALOGO.md) + patrón medido de la competencia
+   (D:\CLIPEYA_PROD\COMPETENCIA_JAMONERO_22AGO.md): hero con persona + vídeo en home
+   (0 de 8 competidores lo tienen) + marcas + proceso 3 pasos + WhatsApp 1-clic
+   (0 de 2 competidores BCN lo tienen) + categoría propia Jamón&Guitarra (0 de 8).
+   ⚠️ SIN CIFRAS INVENTADAS: los packs no llevan precio (lo decide él con Gerard/Andy).
+   ⚠️ El botón de WhatsApp necesita su número real: buscar "PONER_NUMERO" abajo. */
+:root{--tinta:#131010;--tinta2:#1B1715;--linea:#2E2723;--crema:#F5F0E6;--crema2:#CFC5B4;
+--gris:#8F857A;--iberico:#8C2A24;--oro:#C9A227;--r:16px}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--tinta);color:var(--crema);
-  font:16px/1.65 "Inter",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+body{background:var(--tinta);color:var(--crema);font:16px/1.65 Inter,system-ui,sans-serif}
 img{max-width:100%;display:block}
 a{color:inherit;text-decoration:none}
-.wrap{width:min(1120px,92vw);margin:0 auto}
-h1,h2,h3{font-family:"Fraunces","Playfair Display",Georgia,serif;font-weight:700;
-  letter-spacing:-.02em;line-height:1.12}
-h1{font-size:clamp(34px,6vw,62px)}
+.wrap{width:min(1140px,92vw);margin:0 auto}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:700;letter-spacing:-.015em;line-height:1.1}
+h1{font-size:clamp(34px,5.6vw,58px)}
 h2{font-size:clamp(26px,3.6vw,40px)}
-h3{font-size:19px}
-.eyebrow{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--oro);
-  font-weight:700;margin-bottom:14px}
-.lead{color:var(--crema-2);font-size:clamp(16px,1.7vw,19px);max-width:56ch}
-section{padding:clamp(56px,8vw,104px) 0;border-top:1px solid var(--linea)}
-
-/* nav */
-nav{position:sticky;top:0;z-index:40;background:#12100Ee8;backdrop-filter:blur(12px);
-  border-bottom:1px solid var(--linea)}
-nav .wrap{display:flex;align-items:center;gap:26px;padding:15px 0}
-.logo{font-family:"Fraunces",Georgia,serif;font-size:19px;font-weight:700;letter-spacing:-.01em}
+.eyebrow{font-size:11.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--oro);
+font-weight:700;margin-bottom:14px}
+.lead{color:var(--crema2);font-size:clamp(16px,1.6vw,18.5px);max-width:56ch}
+section{padding:clamp(60px,8vw,104px) 0}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 28px;border-radius:999px;
+font-weight:700;font-size:15.5px;background:var(--iberico);color:#fff;transition:.15s}
+.btn:hover{background:#A33832;transform:translateY(-1px)}
+.btn.oro{background:var(--oro);color:#141210}
+.btn.ghost{background:transparent;border:1px solid var(--linea)}
+nav{position:sticky;top:0;z-index:40;background:#131010e6;backdrop-filter:blur(10px);
+border-bottom:1px solid var(--linea)}
+nav .wrap{display:flex;align-items:center;gap:24px;padding:14px 0}
+.logo{font-family:Fraunces,serif;font-size:19px;font-weight:700}
 .logo span{color:var(--oro)}
-nav ul{display:flex;gap:24px;margin-left:auto;list-style:none;font-size:14.5px;color:var(--crema-2)}
-nav ul a:hover{color:var(--crema)}
-.btn{display:inline-block;padding:13px 24px;border-radius:999px;font-weight:700;font-size:15px;
-  background:var(--iberico);color:#fff;transition:.16s;border:1px solid transparent;white-space:nowrap}
-.btn:hover{background:#a33832;transform:translateY(-1px)}
-.btn.ghost{background:transparent;border-color:var(--linea);color:var(--crema)}
-.btn.ghost:hover{border-color:var(--crema-2);background:#ffffff08}
-@media(max-width:820px){nav ul{display:none}}
-
+nav ul{display:flex;gap:22px;margin-left:auto;list-style:none;font-size:14.5px;color:var(--crema2)}
+nav .btn{padding:10px 20px;font-size:14px}
+@media(max-width:860px){nav ul{display:none}}
 /* hero */
-.hero{padding:clamp(60px,9vw,120px) 0;border-top:0;position:relative;overflow:hidden}
+.hero{border-bottom:1px solid var(--linea);position:relative;overflow:hidden}
+.hero .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,5vw,70px);
+align-items:center;padding:clamp(48px,7vw,90px) 0}
+.hero img{border-radius:var(--r);border:1px solid var(--linea);
+box-shadow:0 40px 80px -30px #000}
+.hero .marcas{margin-top:34px;display:flex;gap:22px;flex-wrap:wrap;align-items:center;
+color:var(--gris);font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:600}
+.hero .marcas b{color:var(--crema2)}
 .hero::after{content:"";position:absolute;inset:0;pointer-events:none;
-  background:radial-gradient(720px 420px at 78% 12%,#8C2F2A22,transparent 62%)}
-.hero .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,5vw,64px);align-items:center;
-  position:relative;z-index:1}
-.hero p.lead{margin:20px 0 30px}
-.cta-row{display:flex;gap:12px;flex-wrap:wrap}
-.hero-media{aspect-ratio:4/5;border-radius:var(--r);background:var(--tinta-2);
-  border:1px solid var(--linea);display:grid;place-items:center;overflow:hidden}
-.hueco{color:var(--gris);font-size:13.5px;text-align:center;padding:26px;line-height:1.6}
-.hueco b{display:block;color:var(--oro);font-size:11px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:8px}
-.tiras{display:flex;gap:26px;flex-wrap:wrap;margin-top:32px;color:var(--crema-2);font-size:14px}
-.tiras div{display:flex;align-items:center;gap:8px}
-.tiras i{width:5px;height:5px;border-radius:50%;background:var(--oro);font-style:normal}
-@media(max-width:900px){.hero .grid{grid-template-columns:1fr}.hero-media{aspect-ratio:16/11}}
-
-/* bloques */
-.cols{display:grid;gap:20px}
-.c2{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
-.c3{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
-.card{background:var(--tinta-2);border:1px solid var(--linea);border-radius:var(--r);padding:26px}
-.card h3{margin-bottom:9px}
-.card p{color:var(--crema-2);font-size:15px}
-.card ul{list-style:none;color:var(--crema-2);font-size:15px;margin-top:10px}
-.card li{padding:5px 0 5px 18px;position:relative}
-.card li::before{content:"";position:absolute;left:0;top:13px;width:6px;height:6px;
-  border-radius:50%;background:var(--iberico)}
-
+background:radial-gradient(700px 400px at 82% 8%,#8C2A2426,transparent 60%)}
+@media(max-width:860px){.hero .grid{grid-template-columns:1fr}}
+/* video */
+.video video{width:100%;border-radius:var(--r);border:1px solid var(--linea);display:block}
+.video .marco{position:relative;max-width:420px;margin:0 auto}
+.dosc{display:grid;grid-template-columns:380px 1fr;gap:clamp(30px,5vw,70px);align-items:center}
+@media(max-width:860px){.dosc{grid-template-columns:1fr}}
+/* galeria */
+.galeria{background:var(--tinta2);border-block:1px solid var(--linea)}
+.gg{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:38px}
+.gg figure{position:relative;border-radius:var(--r);overflow:hidden;border:1px solid var(--linea)}
+.gg img{aspect-ratio:1/1;object-fit:cover;transition:.3s}
+.gg figure:hover img{transform:scale(1.04)}
+.gg figcaption{position:absolute;inset-inline:0;bottom:0;padding:30px 16px 13px;font-size:13.5px;
+font-weight:600;background:linear-gradient(transparent,#000c)}
+@media(max-width:700px){.gg{grid-template-columns:repeat(2,1fr)}}
+/* guitarra */
+.gtr .gg{grid-template-columns:repeat(3,1fr)}
+.badge-unico{display:inline-block;background:#C9A22722;border:1px solid #C9A22755;color:var(--oro);
+padding:6px 14px;border-radius:999px;font-size:12.5px;font-weight:700;letter-spacing:.06em;
+margin-bottom:16px}
 /* pasos */
-.pasos{counter-reset:p;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
-.paso{background:var(--tinta-2);border:1px solid var(--linea);border-radius:var(--r);padding:22px;position:relative}
-.paso::before{counter-increment:p;content:counter(p,decimal-leading-zero);
-  font-family:"Fraunces",Georgia,serif;font-size:30px;color:var(--iberico);display:block;margin-bottom:8px}
-.paso b{display:block;margin-bottom:5px;font-size:15.5px}
-.paso p{color:var(--crema-2);font-size:14px}
-
-/* galería */
-.galeria{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
-.gcel{aspect-ratio:1;border-radius:10px;background:var(--tinta-2);border:1px solid var(--linea);
-  display:grid;place-items:center}
-
-/* faq */
-details{border-bottom:1px solid var(--linea);padding:17px 0}
-details summary{cursor:pointer;font-weight:600;font-size:16.5px;list-style:none;
-  display:flex;justify-content:space-between;gap:16px;align-items:flex-start}
-details summary::-webkit-details-marker{display:none}
-details summary::after{content:"+";color:var(--iberico);font-size:22px;line-height:1;flex:0 0 auto}
-details[open] summary::after{content:"−"}
-details p{color:var(--crema-2);margin-top:11px;font-size:15px;max-width:70ch}
-
-/* contacto */
-.contacto{background:var(--tinta-2)}
-form{display:grid;gap:13px;max-width:520px}
-label{font-size:13px;color:var(--crema-2);font-weight:600}
-input,select,textarea{width:100%;padding:13px 15px;border-radius:10px;background:var(--tinta);
-  border:1px solid var(--linea);color:var(--crema);font:inherit;font-size:15px;outline:none}
-input:focus,select:focus,textarea:focus{border-color:var(--iberico)}
-textarea{min-height:110px;resize:vertical}
-.nota-form{font-size:12.5px;color:var(--gris);margin-top:4px}
-
-footer{padding:38px 0;color:var(--gris);font-size:13.5px;border-top:1px solid var(--linea)}
-footer .wrap{display:flex;gap:18px;flex-wrap:wrap;align-items:center;justify-content:space-between}
-
-/* marca de demo */
-.demo{background:var(--oro);color:#1a1500;text-align:center;padding:9px 14px;font-size:12.5px;
-  font-weight:700;letter-spacing:.02em}
+.pasos{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:38px}
+.paso{background:var(--tinta2);border:1px solid var(--linea);border-radius:var(--r);padding:26px}
+.paso .n{font-family:Fraunces,serif;font-size:34px;color:var(--oro)}
+.paso h3{font-size:18px;margin:10px 0 8px}
+.paso p{color:var(--crema2);font-size:14.5px}
+@media(max-width:700px){.pasos{grid-template-columns:1fr}}
+/* packs */
+.packs{background:var(--tinta2);border-block:1px solid var(--linea)}
+.pk{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:38px}
+.pack{border:1px solid var(--linea);border-radius:var(--r);padding:26px;background:var(--tinta)}
+.pack.star{border-color:#C9A22766;background:linear-gradient(180deg,#C9A22712,var(--tinta))}
+.pack h3{font-size:17px;margin-bottom:6px}
+.pack .sub{color:var(--gris);font-size:13px;margin-bottom:16px}
+.pack ul{list-style:none;display:grid;gap:9px;font-size:14px;color:var(--crema2)}
+.pack ul li::before{content:"— ";color:var(--oro)}
+.pack .cta{margin-top:20px;font-size:13.5px;font-weight:700;color:var(--oro)}
+@media(max-width:920px){.pk{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.pk{grid-template-columns:1fr}}
+/* quien */
+.quien .gg{grid-template-columns:repeat(3,1fr)}
+.quien blockquote{font-family:Fraunces,serif;font-size:clamp(20px,2.6vw,28px);line-height:1.35;
+max-width:30ch;margin-top:26px}
+.quien blockquote span{color:var(--oro)}
+/* cta final */
+.final{text-align:center;border-top:1px solid var(--linea)}
+.final .btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+footer{border-top:1px solid var(--linea);padding:26px 0 40px;color:var(--gris);font-size:13px}
+footer .wrap{display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between}
 </style>
 </head>
 <body>
 
-<div class="demo">DEMO / PREVIEW · pendiente de fotos, textos y datos reales del cliente</div>
-
 <nav><div class="wrap">
-  <div class="logo">Luis <span>Carmelo</span></div>
-  <ul>
-    <li><a href="#servicio">El servicio</a></li>
-    <li><a href="#eventos">Eventos</a></li>
-    <li><a href="#como">Cómo funciona</a></li>
-    <li><a href="#faq">Preguntas</a></li>
-  </ul>
-  <a class="btn" href="#contacto">Consultar fecha</a>
+  <div class="logo">Luis Carmelo <span>· Jamón & Guitarra</span></div>
+  <ul><li><a href="#trabajos">Trabajos</a></li><li><a href="#guitarra">Jamón & Guitarra</a></li>
+  <li><a href="#packs">Servicios</a></li><li><a href="#quien">Quién corta</a></li></ul>
+  <a class="btn" href="https://instagram.com/luiscarmelonotasdeamor" target="_blank">Pide tu fecha</a>
 </div></nav>
 
 <header class="hero"><div class="wrap grid">
   <div>
-    <div class="eyebrow">Cortador profesional de jamón</div>
-    <h1>El jamón deja de ser un aperitivo y pasa a ser el espectáculo.</h1>
-    <p class="lead">Corte en directo para bodas, eventos de empresa y celebraciones privadas.
-      Llego, monto, corto delante de tus invitados y me llevo hasta el último plato. Tú no te ocupas de nada.</p>
-    <div class="cta-row">
-      <a class="btn" href="#contacto">Consultar disponibilidad</a>
-      <a class="btn ghost" href="#como">Ver cómo funciona</a>
+    <div class="eyebrow">Barcelona · bodas · empresas · eventos</div>
+    <h1>El corte de jamón que tus invitados van a grabar.</h1>
+    <p class="lead" style="margin-top:18px">Cortador profesional de jamón ibérico para bodas,
+    eventos de empresa y celebraciones. Corte en directo, emplatado continuo y — si quieres —
+    <b style="color:var(--crema)">guitarra española en vivo del mismo que corta</b>. Eso no lo hace nadie más.</p>
+    <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:30px">
+      <!-- PONER_NUMERO: sustituir href por https://wa.me/34XXXXXXXXX?text=Hola%20Luis,%20quiero%20jam%C3%B3n%20en%20mi%20evento -->
+      <a class="btn" href="https://instagram.com/luiscarmelonotasdeamor" target="_blank">WhatsApp directo</a>
+      <a class="btn ghost" href="#trabajos">Ver trabajos</a>
     </div>
-    <div class="tiras">
-      <div><i></i> [Nº] años cortando</div>
-      <div><i></i> [Zona de trabajo]</div>
-      <div><i></i> Eventos dentro y fuera de España</div>
-    </div>
+    <div class="marcas">Cortador de <b>959 · Consorcio Jabugo</b> · <b>Joselito</b> · <b>Azuaga</b> · <b>Mafresa</b></div>
   </div>
-  <div class="hero-media"><div class="hueco"><b>Foto principal</b>
-    Luis cortando en un evento, plano vertical, con invitados detrás.<br>Sale de su Instagram.</div></div>
+  <img src="material/hero_corte_evento_sagrada_familia.jpg"
+       alt="Luis Carmelo con jamón Azuaga delante de la Sagrada Familia">
 </div></header>
 
-<section id="servicio"><div class="wrap">
-  <div class="eyebrow">Quién corta</div>
-  <h2>No contratas un jamón. Contratas a quien lo corta.</h2>
-  <p class="lead" style="margin-top:18px">[Bio real de Luis en 3-4 líneas: dónde se formó, cuánto lleva,
-    en qué tipo de eventos trabaja y qué le diferencia. Aquí es donde se justifica el precio: la persona,
-    no el producto.]</p>
-  <div class="cols c3" style="margin-top:34px">
-    <div class="card"><h3>Corte a cuchillo, en directo</h3>
-      <p>La loncha se hace delante del invitado y se sirve en el momento. Ni bandejas preparadas, ni jamón oreado.</p></div>
-    <div class="card"><h3>Producto seleccionado</h3>
-      <p>Se elige la pieza contigo según el número de invitados y el tipo de evento. [Variedades reales que trabaja].</p></div>
-    <div class="card"><h3>Servicio cerrado</h3>
-      <p>Montaje, corte, reposición y recogida. El equipo lo pongo yo: soporte, cuchillería y todo lo necesario.</p></div>
+<section class="video"><div class="wrap dosc">
+  <div class="marco">
+    <video src="material/reel_corte_DcHJA4LsWVu.mp4" autoplay muted loop playsinline></video>
+  </div>
+  <div>
+    <div class="eyebrow">En directo</div>
+    <h2>No es un plato. Es el momento del evento.</h2>
+    <p class="lead" style="margin-top:16px">Del aeropuerto de Barcelona T1 con 959 a la Fira de
+    Barcelona, del Recinte Modernista de Sant Pau a bodas en jardín con Joselito Gran Reserva.
+    Corte fino, flor de jamón y bandejas que no paran de salir mientras tus invitados miran.</p>
+    <p class="lead" style="margin-top:12px">También showcooking para stands y marcas: tu producto,
+    contado y cortado delante del cliente.</p>
   </div>
 </div></section>
 
-<section id="eventos"><div class="wrap">
-  <div class="eyebrow">Dónde encajo</div>
-  <h2>Cada evento pide un ritmo distinto</h2>
-  <div class="cols c2" style="margin-top:30px">
-    <div class="card"><h3>Celebraciones privadas</h3>
-      <ul><li>Bodas y banquetes</li><li>Cumpleaños y aniversarios</li>
-        <li>Comuniones y bautizos</li><li>Comidas familiares en casa</li></ul></div>
-    <div class="card"><h3>Empresa</h3>
-      <ul><li>Cenas y comidas de empresa</li><li>Inauguraciones y presentaciones</li>
-        <li>Ferias y stands</li><li>Afterworks y networking</li></ul></div>
+<section class="galeria" id="trabajos"><div class="wrap">
+  <div class="eyebrow">Trabajos reales</div>
+  <h2>Donde ha cortado Luis</h2>
+  <div class="gg">
+    <figure><img src="material/corte_evento_aeropuerto_bcn_959.jpg" alt="Stand 959 aeropuerto Barcelona T1"><figcaption>Aeropuerto BCN T1 · stand 959</figcaption></figure>
+    <figure><img src="material/corte_evento_recinte_modernista_sant_pau.jpg" alt="Recinte Modernista Sant Pau"><figcaption>Sant Pau · evento corporativo</figcaption></figure>
+    <figure><img src="material/corte_boda_jardin_joselito.jpg" alt="Boda en jardín con Joselito"><figcaption>Boda en jardín · Joselito</figcaption></figure>
+    <figure><img src="material/corte_terraza_barceloneta.jpg" alt="Rooftop Barceloneta"><figcaption>Rooftop Barceloneta · hotel</figcaption></figure>
+    <figure><img src="material/corte_evento_gastrofira_bcn.jpg" alt="GastroFira Barcelona"><figcaption>GastroFira · ferias y congresos</figcaption></figure>
+    <figure><img src="material/corte_feria_tabla_luis_carmelo.jpg" alt="Tabla grabada Luis Carmelo"><figcaption>Su tabla. Su nombre. Su corte.</figcaption></figure>
   </div>
 </div></section>
 
-<section id="como"><div class="wrap">
+<section class="gtr" id="guitarra"><div class="wrap">
+  <div class="badge-unico">El único en España</div>
+  <h2>Jamón & Guitarra</h2>
+  <p class="lead" style="margin-top:16px">Otros contratan un cortador y aparte un músico.
+  Aquí es la misma persona: corta el jamón y toca la guitarra española en directo.
+  Lo ha hecho en bodas, en Suiza y hasta en Shanghai — y en tu evento nadie lo va a haber visto antes.</p>
+  <div class="gg" style="margin-top:38px">
+    <figure><img src="material/jamon_guitarra_trio_boda.jpg" alt="Trío en boda"><figcaption>Boda · con trío en directo</figcaption></figure>
+    <figure><img src="material/jamon_guitarra_salon_suiza.jpg" alt="Goûts et Terroirs, Suiza"><figcaption>Goûts & Terroirs · Suiza</figcaption></figure>
+    <figure><img src="material/jamon_guitarra_directo_closeup.jpg" alt="Guitarra en directo"><figcaption>El corte y la cuerda, en vivo</figcaption></figure>
+  </div>
+</div></section>
+
+<section><div class="wrap">
   <div class="eyebrow">Cómo funciona</div>
-  <h2>De la llamada al último plato</h2>
-  <div class="pasos" style="margin-top:32px">
-    <div class="paso"><b>Hablamos</b><p>Fecha, sitio, cuántos sois y qué tipo de evento es.</p></div>
-    <div class="paso"><b>Elegimos la pieza</b><p>Te digo qué producto encaja y cuánto jamón hace falta de verdad.</p></div>
-    <div class="paso"><b>Monto</b><p>Llego antes, coloco el puesto y lo dejo listo sin molestar.</p></div>
-    <div class="paso"><b>Corto en directo</b><p>Durante el evento, sirviendo al invitado y reponiendo.</p></div>
-    <div class="paso"><b>Recojo</b><p>Desmonto y me llevo todo. El sitio queda como estaba.</p></div>
+  <h2>Tres pasos y jamón</h2>
+  <div class="pasos">
+    <div class="paso"><div class="n">1</div><h3>Me cuentas tu evento</h3>
+      <p>Fecha, lugar y nº de invitados por WhatsApp o Instagram. Te contesto el mismo día.</p></div>
+    <div class="paso"><div class="n">2</div><h3>Propuesta cerrada en 24 h</h3>
+      <p>Jamón a tu medida (cebo, bellota o bellota 100%), horas de corte y si quieres guitarra en vivo. Sin sorpresas.</p></div>
+    <div class="paso"><div class="n">3</div><h3>El día D, yo me ocupo</h3>
+      <p>Llego antes, monto, corto sin parar y tus invitados se llevan el show. Tú, los aplausos.</p></div>
   </div>
 </div></section>
 
-<section><div class="wrap">
-  <div class="eyebrow">Trabajos</div>
-  <h2>Cómo se ve en un evento real</h2>
-  <p class="lead" style="margin-top:14px">[6-8 fotos suyas de Instagram: puesto montado, plano del corte,
-    detalle del plato, ambiente con invitados.]</p>
-  <div class="galeria" style="margin-top:26px">
-    <div class="gcel"><div class="hueco"><b>Foto 1</b>puesto montado</div></div>
-    <div class="gcel"><div class="hueco"><b>Foto 2</b>corte de cerca</div></div>
-    <div class="gcel"><div class="hueco"><b>Foto 3</b>plato servido</div></div>
-    <div class="gcel"><div class="hueco"><b>Foto 4</b>ambiente</div></div>
-    <div class="gcel"><div class="hueco"><b>Foto 5</b>evento de empresa</div></div>
-    <div class="gcel"><div class="hueco"><b>Foto 6</b>boda</div></div>
+<section class="packs" id="packs"><div class="wrap">
+  <div class="eyebrow">Servicios</div>
+  <h2>Elige el nivel del jamón. Del resto me encargo yo.</h2>
+  <div class="pk">
+    <div class="pack"><h3>Corte en directo</h3><div class="sub">Tu jamón, mi cuchillo</div>
+      <ul><li>2-3 h de corte continuo</li><li>Jamonero, cuchillos y bandejas</li><li>Emplatado y flor de jamón</li></ul>
+      <div class="cta">Pídeme fecha →</div></div>
+    <div class="pack"><h3>Pack Ibérico</h3><div class="sub">Jamón incluido · cebo o bellota</div>
+      <ul><li>Pieza seleccionada por mí</li><li>Corte + emplatado continuo</li><li>Desplazamiento incluido (BCN)</li></ul>
+      <div class="cta">Pídeme fecha →</div></div>
+    <div class="pack"><h3>Pack Bellota 100%</h3><div class="sub">Para eventos que quieren lo mejor</div>
+      <ul><li>Bellota 100% ibérico D.O.</li><li>Corte + maridaje comentado</li><li>Ostras en directo (opcional)</li></ul>
+      <div class="cta">Pídeme fecha →</div></div>
+    <div class="pack star"><h3>Jamón & Guitarra</h3><div class="sub">La experiencia que nadie más hace</div>
+      <ul><li>Todo lo del pack ibérico</li><li>Guitarra española en directo</li><li>El momento que se graba y se comparte</li></ul>
+      <div class="cta">Solo una fecha por día →</div></div>
   </div>
 </div></section>
 
-<section><div class="wrap">
-  <div class="eyebrow">Lo que dicen</div>
-  <h2>Reseñas</h2>
-  <div class="cols c2" style="margin-top:26px">
-    <div class="card"><div class="hueco" style="text-align:left"><b>Reseña real 1</b>
-      Texto literal de un cliente + nombre + tipo de evento.<br>
-      Se saca de sus reseñas de Google o de mensajes suyos. <b style="margin-top:9px">No se inventa ninguna.</b></div></div>
-    <div class="card"><div class="hueco" style="text-align:left"><b>Reseña real 2</b>
-      Igual que la anterior.<br>Si no hay reseñas escritas, este bloque se quita.</div></div>
+<section class="quien" id="quien"><div class="wrap">
+  <div class="eyebrow">Quién corta</div>
+  <h2>Luis Carmelo</h2>
+  <div class="dosc" style="margin-top:36px">
+    <img src="material/quien_corta_retrato_cuchillo.jpg" alt="Luis Carmelo, cortador profesional"
+         style="border-radius:var(--r);border:1px solid var(--linea)">
+    <div>
+      <p class="lead">Cortador profesional y guitarrista. Ha cortado para 959 · Consorcio Jabugo,
+      Joselito, Azuaga y Mafresa; en el aeropuerto de Barcelona, la Fira, Sant Pau, bodas por toda
+      Cataluña — y fuera: Suiza, Shanghai.</p>
+      <blockquote>«Recorrí España en bici con una gira que llamé
+      <span>Sangre, Jamón y Lágrimas</span>. El jamón se respeta: se corta fino y se cuenta bien.»</blockquote>
+    </div>
   </div>
 </div></section>
 
-<section id="faq"><div class="wrap">
-  <div class="eyebrow">Preguntas</div>
-  <h2>Lo que siempre me preguntan</h2>
-  <div style="margin-top:24px;max-width:820px">
-    <details open><summary>¿Cuánta gente da un jamón?</summary>
-      <p>[Respuesta real de Luis, con su ratio de raciones por pieza.]</p></details>
-    <details><summary>¿Cuánto tiempo estás cortando?</summary>
-      <p>[Duración habitual del servicio y qué pasa si el evento se alarga.]</p></details>
-    <details><summary>¿El jamón lo pones tú o lo pongo yo?</summary>
-      <p>[Las dos opciones y qué recomienda en cada caso.]</p></details>
-    <details><summary>¿A qué zonas te desplazas?</summary>
-      <p>[Zona base, desplazamientos nacionales y fuera de España.]</p></details>
-    <details><summary>¿Qué necesitas del sitio?</summary>
-      <p>[Espacio, mesa, luz, enchufe: lo que haga falta.]</p></details>
-    <details><summary>¿Cómo se reserva la fecha?</summary>
-      <p>[Cómo se confirma y con cuánta antelación conviene.]</p></details>
+<section class="final"><div class="wrap">
+  <h2>¿Jamón en tu evento?</h2>
+  <p class="lead" style="margin:16px auto 0;max-width:46ch">Dime fecha, lugar e invitados
+  y en 24 horas tienes propuesta cerrada.</p>
+  <div class="btns">
+    <!-- PONER_NUMERO: WhatsApp real de Luis -->
+    <a class="btn" href="https://instagram.com/luiscarmelonotasdeamor" target="_blank">WhatsApp</a>
+    <a class="btn oro" href="https://instagram.com/luiscarmelonotasdeamor" target="_blank">Instagram @luiscarmelonotasdeamor</a>
   </div>
-</div></section>
-
-<section class="contacto" id="contacto"><div class="wrap">
-  <div class="eyebrow">Consultar fecha</div>
-  <h2>Dime qué evento tienes y te digo si puedo</h2>
-  <p class="lead" style="margin:16px 0 28px">Cuantos más detalles me des, más concreto es el presupuesto.
-    Contesto el mismo día.</p>
-  <form onsubmit="return false">
-    <div><label for="n">Tu nombre</label><input id="n" placeholder="Nombre y apellidos"></div>
-    <div><label for="t">Teléfono o WhatsApp</label><input id="t" placeholder="Para contestarte rápido"></div>
-    <div><label for="f">Fecha del evento</label><input id="f" type="date"></div>
-    <div><label for="e">Tipo de evento</label>
-      <select id="e"><option>Boda</option><option>Evento de empresa</option>
-        <option>Cumpleaños o aniversario</option><option>Comunión o bautizo</option>
-        <option>Feria o stand</option><option>Otro</option></select></div>
-    <div><label for="p">Nº de invitados aproximado</label><input id="p" placeholder="Aunque sea a ojo"></div>
-    <div><label for="l">Localidad</label><input id="l" placeholder="Dónde es el evento"></div>
-    <div><label for="m">Cuéntame algo más</label><textarea id="m" placeholder="Horario, sitio, si hay más catering…"></textarea></div>
-    <button class="btn" type="submit" style="justify-self:start">Enviar consulta</button>
-    <p class="nota-form">DEMO: el formulario todavía no envía. Se conecta al WhatsApp o al correo del cliente.</p>
-  </form>
 </div></section>
 
 <footer><div class="wrap">
-  <div>Luis Carmelo · Cortador profesional de jamón · [teléfono] · [email]</div>
-  <div><a href="https://www.instagram.com/luiscarmelonotasdeamor" target="_blank" rel="noopener">Instagram</a></div>
+  <div>Luis Carmelo · Cortador de jamón profesional · Barcelona</div>
+  <div>Bodas · Empresas · Ferias · Showcooking · Jamón & Guitarra</div>
 </div></footer>
 
 </body>
