@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Booking — SIX Booking Agency</title>
+<meta name="description" content="Solicita el booking de un artista de SIX para tu club, festival o evento. Tech house y techno, worldwide.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#000000">
+<link rel="icon" type="image/png" href="assets/monograma_6_naranja.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<input type="checkbox" id="nav-toggle" class="nav-toggle">
+<header class="site-header">
+  <a class="logo" href="index.html" aria-label="SIX Booking Agency, inicio"><img src="assets/wordmark_six.png" alt="SIX Booking Agency" width="236" height="112"></a>
+  <nav class="nav-inline" aria-label="Principal">
+    <a href="index.html#agencia">Agencia</a>
+    <a href="roster.html">Roster</a>
+    <a href="tienda.html">Tienda</a>
+    <a href="academia.html">Academia</a>
+    <a class="btn" href="contacto.html">Booking</a>
+  </nav>
+  <label for="nav-toggle" class="burger" aria-label="Abrir o cerrar el menú"><span></span><span></span></label>
+</header>
+<nav class="overlay" aria-label="Menú">
+  <div class="overlay__menu">
+    <a href="index.html#agencia">Agencia<span>→</span></a>
+    <a href="roster.html">Roster<span>→</span></a>
+    <a href="tienda.html">Tienda<span>→</span></a>
+    <a href="academia.html">Academia<span>→</span></a>
+    <a href="contacto.html">Booking<span>→</span></a>
+  </div>
+  <div class="overlay__foot">
+    <a href="mailto:sergio@sixbookings.com">sergio@sixbookings.com</a>
+    <a href="mailto:xavi@sixbookings.com">xavi@sixbookings.com</a>
+    <a href="mailto:ivan@sixbookings.com">ivan@sixbookings.com</a>
+    <a href="https://wa.me/[NUMERO]">WhatsApp · [NUMERO]</a>
+  </div>
+</nav>
+
+<main>
+<section class="page-head">
+  <p class="eyebrow"><b>SIX</b> Booking</p>
+  <h1 class="display"><span>Booking</span></h1>
+  <p class="p-m muted">Solicita un artista del roster para tu club, festival o evento. Cuéntanos quién, dónde y cuándo, y te respondemos con disponibilidad y condiciones.</p>
+</section>
+
+<section class="section" id="proceso">
+  <div class="steps">
+    <div class="step"><b>01</b><h3>Solicitud</h3><p class="p-s muted">Rellena el formulario o escríbenos por email o WhatsApp con el artista, la ciudad y la fecha del evento.</p></div>
+    <div class="step"><b>02</b><h3>Disponibilidad y condiciones</h3><p class="p-s muted">Confirmamos disponibilidad y te pasamos las condiciones de la fecha: caché, rider y logística.</p></div>
+    <div class="step"><b>03</b><h3>Contrato y confirmación</h3><p class="p-s muted">Firmamos el contrato, cerramos viajes y horarios, y la fecha queda confirmada.</p></div>
+  </div>
+</section>
+
+<section class="section" id="formulario">
+  <div class="split">
+    <div class="section__head">
+      <p class="num">Contacto directo</p>
+      <h2 class="h-m">Habla con SIX</h2>
+      <p class="p-m muted">Tres socios, un correo cada uno. Escribe al que prefieras o usa el formulario.</p>
+      <div class="contact-list">
+        <a href="mailto:sergio@sixbookings.com"><small>Sergio</small>sergio@sixbookings.com</a>
+        <a href="mailto:xavi@sixbookings.com"><small>Xavi</small>xavi@sixbookings.com</a>
+        <a href="mailto:ivan@sixbookings.com"><small>Iván</small>ivan@sixbookings.com</a>
+        <a href="https://wa.me/[NUMERO]"><small>WhatsApp</small>[NUMERO]</a>
+      </div>
+    </div>
+    <form class="form" action="mailto:xavi@sixbookings.com" method="post" enctype="text/plain">
+      <div class="field"><label for="nombre">Nombre</label><input id="nombre" name="nombre" type="text" required autocomplete="name"></div>
+      <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+      <div class="field"><label for="promotora">Club / promotora</label><input id="promotora" name="promotora" type="text" autocomplete="organization"></div>
+      <div class="field"><label for="artista">Artista</label><input id="artista" name="artista" type="text" placeholder="[NOMBRE ARTISTA]"></div>
+      <div class="field"><label for="ciudad">Ciudad / país</label><input id="ciudad" name="ciudad" type="text"></div>
+      <div class="field"><label for="fecha">Fecha del evento</label><input id="fecha" name="fecha" type="date"></div>
+      <div class="field full"><label for="mensaje">Mensaje</label><textarea id="mensaje" name="mensaje"></textarea></div>
+      <div class="form__foot full">
+        <button class="btn" type="submit">Enviar solicitud <span aria-hidden="true">→</span></button>
+        <p class="p-xs muted">Demo: el botón abre tu cliente de correo. En la web final el formulario irá conectado a [FORMULARIO / CRM].</p>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer__brand">
+    <img src="assets/wordmark_six.png" alt="SIX Booking Agency" width="236" height="112">
+    <p>Tech House / Techno<br>Artists · Worldwide</p>
+  </div>
+  <div class="footer__col">
+    <h4>Roster por zona</h4>
+    <a href="roster.html#worldwide">Worldwide</a>
+    <a href="roster.html#europe">Europe</a>
+    <a href="roster.html#latam">Latam</a>
+    <a href="roster.html#portugal">Portugal</a>
+    <a href="roster.html#spain">Spain</a>
+    <a href="roster.html#uk">UK</a>
+  </div>
+  <div class="footer__col">
+    <h4>Menú</h4>
+    <a href="roster.html">Roster</a>
+    <a href="tienda.html">Tienda</a>
+    <a href="academia.html">Academia</a>
+    <a href="contacto.html">Booking</a>
+  </div>
+  <div class="footer__col">
+    <h4>Booking y contacto</h4>
+    <a href="mailto:sergio@sixbookings.com">sergio@sixbookings.com</a>
+    <a href="mailto:xavi@sixbookings.com">xavi@sixbookings.com</a>
+    <a href="mailto:ivan@sixbookings.com">ivan@sixbookings.com</a>
+    <a href="https://wa.me/[NUMERO]">WhatsApp · [NUMERO]</a>
+    <a href="[ENLACE INSTAGRAM]">Instagram ↗</a>
+    <a href="[ENLACE SOUNDCLOUD]">SoundCloud ↗</a>
+  </div>
+  <div class="footer__bottom">
+    <span>© 2026 SIX Booking Agency · sixbookings.com</span>
+    <span>Aviso legal · Privacidad · Cookies: [PENDIENTE CLIENTE]</span>
+    <span>Web · Clipeya</span>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/[NUMERO]" aria-label="Escríbenos por WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c-.1-.1-.2-.2-.4-.3Z"/></svg>
+  <span>WhatsApp</span>
+</a>
+</body>
+</html>
